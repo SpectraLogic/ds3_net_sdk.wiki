@@ -3,6 +3,7 @@
 To run the PowerShell DS3 SDK you'll need to have PowerShell version 3.0 or above.
 
 First check what version of PowerShell is currently installed.
+
 1. Press the Windows key on the keyboard between ctrl and alt.
 2. Type "PowerShell" in the search box.
 3. Click "Windows PowerShell" with the blue icon. A blue window should appear.
@@ -11,12 +12,14 @@ First check what version of PowerShell is currently installed.
 5. If a number of 3 or greater appears when you press enter, then you can skip the rest of this section.
 	
 Before we download the installer we need to check whether you're running 64-bit Windows.
+
 1. Press the Windows key on the keyboard between ctrl and alt.
 2. Type "version" in the search box.
 3. Click "Show which operating system your computer is running."
 4. Under "System type" check to see whether it says 64-bit.
 	
 Download and install the latest version of PowerShell.
+
 1. Open the following link in your web browser:
        http://www.microsoft.com/en-us/download/details.aspx?id=40855
 2. Click the big "Download" button.
@@ -28,6 +31,7 @@ Download and install the latest version of PowerShell.
 # Install the DS3 PowerShell Module
 
 Now install the DS3 module into PowerShell.
+
 1. Log into a http://github.com account that has access to the SpectraLogic organization.
 2. Download https://github.com/SpectraLogic/ds3_net_sdk/releases/download/v1.3.1/Ds3ClientInstaller.exe
 3. Double-click the installer to run it. The installer has no options or dialogs; it runs silently and completes silently.
@@ -35,6 +39,7 @@ Now install the DS3 module into PowerShell.
 # Use the DS3 PowerShell Module
 
 Start a PowerShell session and start using the DS3 commands.
+
 1. Press the Windows key on the keyboard between ctrl and alt.
 2. Type "PowerShell" in the search box.
 3. Click "Windows PowerShell" with the blue icon. A blue window should appear.
