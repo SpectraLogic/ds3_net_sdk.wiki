@@ -23,7 +23,7 @@ Download and install the latest version of PowerShell.
 1. Open the following link in your web browser:
        http://www.microsoft.com/en-us/download/details.aspx?id=40855
 2. Click the big "Download" button.
-3. If you're running a 64-bit version of Windows, click the checkbox next to "Windows6.1-KB2819745-x64-MultiPkg.msu". Otherwise, click the checkbox next to "Windows6.1-KB2819745-x86-MultiPkg.msu". (Windows6.1 refers to Microsoft's internal version number. This actually means Windows 7.)
+3. If you're running a 64-bit version of Windows, click the checkbox next to "Windows6.1-KB2819745-*x64*-MultiPkg.msu". Otherwise, click the checkbox next to "Windows6.1-KB2819745-*x86*-MultiPkg.msu". (Windows6.1 refers to Microsoft's internal version number. This actually means Windows 7.)
 4. Click the "Next" button in the lower right corner of the web page. Your browser should start downloading the installer.
 5. Different browsers have different default download locations. Locate the installer in Windows explorer and double-click it.
 6. Click next, ok, finish, etc. until the installer completes.
