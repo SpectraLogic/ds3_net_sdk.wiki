@@ -6,7 +6,7 @@ Unit tests for the .NET DS3 SDK are written with [NUnit](http://nunit.org/?p=dow
 2. Download and install the [NUnit](http://nunit.org/?p=download) test runner.
 3. Start the test runner GUI from the start menu.
 4. Click File -> Open.
-5. Open ds3_net_sdk\TestDs3\bin\Debug\TestDs3.dll
+5. Open ds3_net_sdk\TestDs3\bin\Debug\TestDs3.dll or ds3_net_sdk\TestDs3Client\bin\Debug\TestDs3Client.dll depending on whether you want to run the SDK tests or the PowerShell tests.
 6. Click the root of the tree to the left.
 7. Click Run to run the tests.
 
