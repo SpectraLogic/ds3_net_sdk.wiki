@@ -32,9 +32,8 @@ Download and install the latest version of PowerShell.
 
 Now install the DS3 module into PowerShell.
 
-1. Log into a http://github.com account that has access to the SpectraLogic organization.
-2. Download https://github.com/SpectraLogic/ds3_net_sdk/releases/download/v1.3.1/Ds3ClientInstaller.exe
-3. Double-click the installer to run it. The installer has no options or dialogs; it runs silently and completes silently.
+1. Download the latest Ds3ClientInstaller.exe from the [Releases](../releases) page.
+2. Double-click the installer to run it. The installer has no options or dialogs; it runs silently and completes silently.
 
 # Use the DS3 PowerShell Module
 
