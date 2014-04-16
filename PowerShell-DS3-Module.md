@@ -1,3 +1,5 @@
+This page documents how to install and use the PowerShell DS3 module.
+
 # Upgrade PowerShell
 
 To run the PowerShell DS3 SDK you'll need to have PowerShell version 3.0 or above.
