@@ -43,7 +43,7 @@ namespace Ds3Example
 
 ```
 
-This example performs a bulk put of three files to a remote DS3 appliance.
+This example performs a bulk put of three files to a remote DS3 appliance and retrieves the list of objects to verify that the operations succeeded.
 
 ```csharp
 
