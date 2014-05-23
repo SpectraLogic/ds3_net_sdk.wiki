@@ -7,6 +7,7 @@ To work with the SDK source code you'll need to download and install [Microsoft 
 3. In the Solution Explorer window on the right, right click the top solution element.
 4. Click "Configuration Manager..."
 5. Select "Release" or "Debug" in the drop-down on the top-right. "Debug" bundles debugging symbols with .dlls so you can debug the SDK with Visual Studio. "Release" should be used when creating a distributable.
+   * Note that you **must build in release mode at least once** because the PowerShell installer project depends on the client binary in the release directory.
 6. Click "Close" to exit the configuration manager.
 7. Press Ctrl+Shift+b to build all projects in the solution.
 
