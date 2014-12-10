@@ -8,7 +8,7 @@ To build the package:
 
 * Open a command prompt
 * `cd %path_containing_sdk_repository%\DS3`
-* `nuget pack Ds3.csproj -Props Configuration=Release` or `nuget pack Ds3.csproj -Props Configuration=Debug`
+* `nuget pack Ds3.csproj -Prop Configuration=Release` or `nuget pack Ds3.csproj -Prop Configuration=Debug`
 
 # Set Up a Local NuGet Repository
 
