@@ -1,5 +1,11 @@
 Unit tests for the .NET DS3 SDK are written with [NUnit](http://nunit.org/?p=download).
 
+# Using the Console Runner
+1. First [Build the SDK from Source](./Building-from-Source)
+2. From command line, navigate to the root directory `ds3_net_sdk` and run the command
+   <br />`./packages/NUnit.ConsoleRunner.{version}/tools/nunit3-console.exe TestDs3/bin/Release/TestDs3.dll`
+   <br />Note that `{version}` represents the NUnit version
+
 # Using the GUI Runner
 
 1. First [Build the SDK from Source](./Building-from-Source)
