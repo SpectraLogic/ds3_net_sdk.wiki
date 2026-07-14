@@ -1,25 +1,26 @@
-# Install the NuGet CLI
+# Building the DS3 SDK NuGet Package (Modern SDK)
 
-By default Visual Studio comes with NuGet package management, but you'll still need to get the CLI to create a package. The latest version of the cli is always available at [http://nuget.org/nuget.exe](http://nuget.org/nuget.exe). You'll have to place it in a directory that your PATH environment variable includes.
+The modernized SDK is configured to generate the NuGet package automatically during build if configured, or manually via the `dotnet pack` command.
 
-# Build the NuGet Package
+## Building the Package
 
-To build the package:
+To create the NuGet package (.nupkg) containing all target frameworks:
 
-* Open a command prompt
-* `cd %path_containing_sdk_repository%\DS3`
-* `nuget pack Ds3.csproj -Prop Configuration=Release` or `nuget pack Ds3.csproj -Prop Configuration=Debug`
+```bash
+dotnet pack Ds3/Ds3.csproj -c Release
+```
 
-# Set Up a Local NuGet Repository
+The resulting package will be located in `Ds3/bin/Release/`.
 
-To install the package you've just created into a client project, you can simply configure Visual Studio to use the DS3 directory as a NuGet repository.
+## Local NuGet Feed
 
-* Open Visual Studio
-* Navigate to Tools -> NuGet Package Manager -> Package Manager Settings
-* Navigate to NuGet Package Manager -> Package Sources
-* Click the "+" sign button to add a repository.
-* Change the "Name" to whatever you like.
-* Change the "Source" to `%path_containing_sdk_repository%\DS3`
-* Click OK
+To test the package locally:
+1. Create a directory for your local feed.
+2. Copy the generated `.nupkg` to that directory.
+3. Add the directory as a source in NuGet:
+   ```bash
+   dotnet nuget add source /path/to/your/local/feed --name LocalDS3
+   ```
 
-You now have the DS3 SDK available as a NuGet package. See [NuGet.org](http://www.nuget.org/) for more information about how to use NuGet.
+---
+Looking for legacy v5.4.0 instructions? See [Legacy Building the NuGet Package](./Legacy-Building-the-DS3-SDK-NuGet-package).
